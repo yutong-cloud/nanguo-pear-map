@@ -1,7 +1,9 @@
-# 辽宁省南果梨产地可视化
+# 鞍梨动力 · 南果梨产销运营大屏
 
-基于 [ThreeMaps](https://github.com/wangscript007/ThreeMaps) 的辽宁省三维地图。覆盖 14 个地级市，鞍山为南果梨产地标注及演示飞线的起点。图表数值和飞线关系为演示内容。
+[打开运营大屏](https://yutong-cloud.github.io/nanguo-pear-map/)
 
-GitHub Pages 的发布文件在 `docs/`，由 `main` 分支的 `/docs` 发布。
+基于 [ThreeMaps](https://github.com/wangscript007/ThreeMaps) 的辽宁省三维地图，展示鞍山·海城收储与大连校园、赛事销售之间的业务联系。两侧图表覆盖验收分流、收储库存、加工排产和能量胶销售履约。八个图框和地图节点使用采收季六周演示数据，顶部两项单独显示项目阶段累计口径。
 
-辽宁各市的边界来自 [DataV.GeoAtlas](https://datav.aliyun.com/portal/school/atlas/atlas_publish) 的数据镜像，省界由市界提取，周边底图取自原项目。原项目的 Apache 2.0 许可见 [LICENSE](LICENSE)。
+GitHub Pages 从 `main` 分支的 `/docs` 目录发布。运营数据和图表、节点配置见 [docs/assets](docs/assets)。
+
+辽宁各市边界取自 [DataV.GeoAtlas](https://datav.aliyun.com/portal/school/atlas/atlas_publish) 的数据镜像，省界由市界提取，周边底图取自原项目。[Apache 2.0 许可](LICENSE)

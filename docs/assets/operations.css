@@ -1,0 +1,180 @@
+.large-screen .m-header-title {
+  font-family: "YouSheBiaoTiHei", "阿里妈妈数黑体 Bold", "Microsoft YaHei", sans-serif;
+  font-size: 40px;
+}
+
+.large-screen .large-screen-wrap .top-count-card > div {
+  padding: 0 30px;
+}
+
+.count-card .value > .amount-prefix {
+  font-size: 17px;
+  margin-right: 5px;
+}
+
+.operations-pie-layout {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+  min-height: 0;
+  width: 100%;
+}
+
+.operations-pie-3d,
+.operations-pie-layout .operations-pie-sales {
+  position: relative;
+  flex: 0 0 51%;
+  min-width: 0;
+  margin-left: 3px;
+  pointer-events: auto;
+}
+
+.operations-pie-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.operations-pie-center,
+.operations-pie-hover {
+  text-align: center;
+  color: #D9F4FF;
+}
+
+.operations-pie-center {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.operations-pie-center strong {
+  color: #ECFDFF;
+  font-size: 13px;
+}
+
+.operations-pie-hover {
+  position: relative;
+  height: 100%;
+  display: grid;
+  place-content: center;
+  padding-bottom: 23px;
+  box-sizing: border-box;
+}
+
+.operations-pie-detail {
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 10px;
+  color: #8FFFE7;
+}
+
+.operations-pie-sales-caption {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.operations-legend {
+  box-sizing: border-box;
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  padding: 0 10px 0 4px;
+  color: #F0FAFF;
+  font-size: 12px;
+  pointer-events: auto;
+}
+
+.operations-legend-row {
+  display: grid;
+  grid-template-columns: 9px minmax(0, 1fr) auto;
+  gap: 6px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.operations-legend-color {
+  width: 8px;
+  height: 8px;
+  border: 2px solid;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.operations-legend-row b {
+  color: #A3EDFF;
+}
+
+.operations-city-label {
+  color: #B9E9F9;
+  white-space: nowrap;
+  opacity: .82;
+  font-size: 14px;
+  text-shadow: 0 1px 3px #051621;
+}
+
+.operations-map-node button {
+  appearance: none;
+  cursor: pointer;
+  border: 1px solid #53CFDA;
+  border-radius: 5px;
+  padding: 4px 7px;
+  background: #09293DEB;
+  color: #E4FCFF;
+  font: 600 13px/1.4 "Microsoft YaHei", sans-serif;
+  white-space: nowrap;
+}
+
+.operations-map-node button[aria-expanded="true"] {
+  border-color: #80FFE5;
+  color: #A5FFEC;
+}
+
+.operations-map-popup {
+  width: 218px;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #4B87A6;
+  background: #091D31F5;
+  color: #EDF9FF;
+  box-shadow: 0 0 20px #25C9E33D;
+  font: 12px/1.4 "Microsoft YaHei", sans-serif;
+}
+
+.operations-map-popup strong {
+  display: block;
+  padding-bottom: 6px;
+  font-size: 14px;
+  color: #A5FFEC;
+}
+
+.operations-map-popup dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 5px 10px;
+}
+
+.operations-map-popup dd {
+  margin: 0;
+  color: #A2E9FF;
+  text-align: right;
+}
+
+.operations-map-popup small {
+  display: block;
+  margin-top: 7px;
+  color: #A8BECE;
+}
+
+.operations-map-popup p {
+  margin: 0;
+}
